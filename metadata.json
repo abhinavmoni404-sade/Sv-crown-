@@ -1,0 +1,6 @@
+{
+  "name": "SV Crowns Real Estate",
+  "description": "SV Crowns Real Estate is a real estate agency in Patiala, Punjab assisting property buyers and sellers across residential, commercial, and land categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
